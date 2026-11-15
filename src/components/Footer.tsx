@@ -56,6 +56,27 @@ function Footer({ currentAppId, disclaimer, labels }: FooterProps) {
                 <span className="app-footer-copyright">&copy; {year} Won Ho Lee &middot; PHT Lab</span>
             </div>
 
+            <div className="app-footer-meta">
+                <span aria-hidden="true">&hearts;</span>
+                <a
+                    href="https://github.com/sponsors/whlee5503-dot"
+                    className="app-footer-hub-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub Sponsors
+                </a>
+                <span className="app-footer-sep">&middot;</span>
+                <a
+                    href="https://ko-fi.com/phtlab"
+                    className="app-footer-hub-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Ko-fi
+                </a>
+            </div>
+
             <p className="app-footer-disclaimer">{disclaimer}</p>
         </footer>
     );
